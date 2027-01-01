@@ -46,7 +46,6 @@ jobs:
           chmod +x gradlew
           ./gradlew build --no-daemon
       - uses: actions/upload-artifact@v4
-      - uses: actions/upload-artifact@v4
         with:
           name: ww2nuke-jar
           path: mdk/build/libs/*.jar
